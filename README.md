@@ -14,7 +14,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 16 2026 21:53:39 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 17 2026 05:59:20 GMT+0800 (China Standard Time) -->
 
 1. [云初令](https://www.zhihu.com/search?q=%E4%BA%91%E5%88%9D%E4%BB%A4)
 1. [F06-PX093-a7d631e4](https://www.zhihu.com/search?q=F06-PX093-a7d631e4)
@@ -25,7 +25,6 @@
 1. [2026 重新认识一下](https://www.zhihu.com/search?q=2026%20%E9%87%8D%E6%96%B0%E8%AE%A4%E8%AF%86%E4%B8%80%E4%B8%8B)
 1. [知乎2026年度盘点](https://www.zhihu.com/search?q=%E7%9F%A5%E4%B9%8E2026%E5%B9%B4%E5%BA%A6%E7%9B%98%E7%82%B9)
 1. [知乎 2026 年度之问](https://www.zhihu.com/search?q=%E7%9F%A5%E4%B9%8E%202026%20%E5%B9%B4%E5%BA%A6%E4%B9%8B%E9%97%AE)
-1. [OpenAI发布GPT-6.3 Astra](https://www.zhihu.com/search?q=OpenAI%E5%8F%91%E5%B8%83GPT-6.3%20Astra)
 1. [偷骑同学电动车身亡车主被判赔](https://www.zhihu.com/search?q=%E5%81%B7%E9%AA%91%E5%90%8C%E5%AD%A6%E7%94%B5%E5%8A%A8%E8%BD%A6%E8%BA%AB%E4%BA%A1%E8%BD%A6%E4%B8%BB%E8%A2%AB%E5%88%A4%E8%B5%94)
 
 <!-- END -->
