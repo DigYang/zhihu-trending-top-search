@@ -14,14 +14,18 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Fri Dec 18 2026 14:06:52 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Fri Dec 18 2026 21:33:28 GMT+0800 (China Standard Time) -->
 
+1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek%E5%B4%A9%E4%BA%86)
+1. [幽灵外卖](https://www.zhihu.com/search?q=%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96)
+1. [PEL](https://www.zhihu.com/search?q=PEL)
 1. [F06-PX093-a7d631e4](https://www.zhihu.com/search?q=F06-PX093-a7d631e4)
 1. [隔离回归核对](https://www.zhihu.com/search?q=%E9%9A%94%E7%A6%BB%E5%9B%9E%E5%BD%92%E6%A0%B8%E5%AF%B9)
 1. [OpenAI连发12篇重大数学猜想研究手稿](https://www.zhihu.com/search?q=OpenAI%E8%BF%9E%E5%8F%9112%E7%AF%87%E9%87%8D%E5%A4%A7%E6%95%B0%E5%AD%A6%E7%8C%9C%E6%83%B3%E7%A0%94%E7%A9%B6%E6%89%8B%E7%A8%BF)
 1. [知乎开放平台找选题](https://www.zhihu.com/search?q=%E7%9F%A5%E4%B9%8E%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0%E6%89%BE%E9%80%89%E9%A2%98)
 1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=%E6%B5%99%E5%A4%A7%E5%AD%99%E4%BF%8A%E6%B6%B5%E7%A7%B0%E8%A7%A3%E5%86%B3JEPA%E9%9A%BE%E9%A2%98)
 1. [OpenAI发布Skydive](https://www.zhihu.com/search?q=OpenAI%E5%8F%91%E5%B8%83Skydive)
+1. [多家追觅系公司股权被冻结](https://www.zhihu.com/search?q=%E5%A4%9A%E5%AE%B6%E8%BF%BD%E8%A7%85%E7%B3%BB%E5%85%AC%E5%8F%B8%E8%82%A1%E6%9D%83%E8%A2%AB%E5%86%BB%E7%BB%93)
 1. [曝哈兰德计划离开曼城](https://www.zhihu.com/search?q=%E6%9B%9D%E5%93%88%E5%85%B0%E5%BE%B7%E8%AE%A1%E5%88%92%E7%A6%BB%E5%BC%80%E6%9B%BC%E5%9F%8E)
 1. [博主实测腾势 N9 遭蔚来投诉](https://www.zhihu.com/search?q=%E5%8D%9A%E4%B8%BB%E5%AE%9E%E6%B5%8B%E8%85%BE%E5%8A%BF%20N9%20%E9%81%AD%E8%94%9A%E6%9D%A5%E6%8A%95%E8%AF%89)
 1. [复联5口碑](https://www.zhihu.com/search?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91)
