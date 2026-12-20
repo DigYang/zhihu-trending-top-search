@@ -14,7 +14,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sun Dec 20 2026 13:50:05 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 21 2026 00:40:28 GMT+0800 (China Standard Time) -->
 
 1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek%E5%B4%A9%E4%BA%86)
 1. [幽灵外卖](https://www.zhihu.com/search?q=%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96)
