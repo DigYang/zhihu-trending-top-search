@@ -14,7 +14,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Mon Dec 28 2026 01:14:42 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 05:48:00 GMT+0800 (China Standard Time) -->
 
 1. [92号汽油重回7元时代](https://www.zhihu.com/search?q=92%E5%8F%B7%E6%B1%BD%E6%B2%B9%E9%87%8D%E5%9B%9E7%E5%85%83%E6%97%B6%E4%BB%A3)
 1. [圣诞树](https://www.zhihu.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91)
